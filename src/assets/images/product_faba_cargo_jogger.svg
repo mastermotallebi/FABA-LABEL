@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="28" fill="#F5F6F8"/>
+  <ellipse cx="200" cy="356" rx="86" ry="11" fill="#E4E4E7"/>
+  <!-- Cargo Jogger Pants in Warm Olive-Stone -->
+  <path d="M132 60 L268 60 L278 164 L268 338 L224 338 L204 176 L196 176 L176 338 L132 338 L122 164 Z" fill="#4A5248" stroke="#363C35" stroke-width="3" stroke-linejoin="round"/>
+  <!-- Elastic Waistband -->
+  <rect x="132" y="54" width="136" height="24" rx="6" fill="#363C35"/>
+  <path d="M188 70 Q186 98 180 112" stroke="#D6D3CD" stroke-width="3" stroke-linecap="round"/>
+  <path d="M212 70 Q214 98 220 112" stroke="#D6D3CD" stroke-width="3" stroke-linecap="round"/>
+  <!-- Side Cargo Pockets -->
+  <rect x="122" y="162" width="28" height="46" rx="5" fill="#3E463D" stroke="#2D332C" stroke-width="2"/>
+  <path d="M122 174 L150 174" stroke="#2D332C" stroke-width="2"/>
+  <rect x="250" y="162" width="28" height="46" rx="5" fill="#3E463D" stroke="#2D332C" stroke-width="2"/>
+  <path d="M250 174 L278 174" stroke="#2D332C" stroke-width="2"/>
+  <!-- Ribbed Ankle Cuffs -->
+  <rect x="132" y="324" width="44" height="16" rx="4" fill="#363C35"/>
+  <rect x="224" y="324" width="44" height="16" rx="4" fill="#363C35"/>
+</svg>
